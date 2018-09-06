@@ -5,3 +5,6 @@
     + [World Building](https://github.com/AllButtsStudio/Documentation/wiki/World-Building)
         + [Planets](https://github.com/AllButtsStudio/Documentation/wiki/Planets)
         + [Races](https://github.com/AllButtsStudio/Documentation/wiki/Races)
+        + [Factions](https://github.com/AllButtsStudio/Documentation/wiki/Factions)
+        + [Characters](https://github.com/AllButtsStudio/Documentation/wiki/Characters)
+        + [Plot and General Notes](https://github.com/AllButtsStudio/Documentation/wiki/Plot-and-General-Notes)
