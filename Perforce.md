@@ -13,7 +13,7 @@ https://www.perforce.com/downloads/helix-visual-client-p4v
 ## Setup
 * https://docs.unrealengine.com/en-us/Engine/Basics/SourceControl/Perforce 
  * Note: most users can start at the section labeled "Setting up a Local Workspace"
- * Your workspace should roughly look like this: ![](https://imgur.com/a/2cm4uDN)
+ * Your workspace should roughly look like this: ![workspace](https://i.imgur.com/0Xt8wWr.png)
 
 ---
 ## Environment Variables
